@@ -1,2 +1,2 @@
-[[Link Text|Home]]
+[[Home]]
 [[Posts]]
